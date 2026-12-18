@@ -1,7 +1,7 @@
 # 🌊 MeridiDepths
 
-**Dive from the surface to the bottom of the deepest ocean trenches — and watch the world's currents flow, right in your browser.**
-海面から海溝の底まで、スクロールで潜っていく深海図鑑です。世界の海の流れも眺められます。
+**Dive from the surface to the bottom of the deepest ocean trenches — watch black smokers, glowing animals and the world's currents, right in your browser.**<br>
+海面から海溝の底まで、スクロールで潜っていく深海図鑑です。熱水噴出孔や生き物の光、世界の海の流れも眺められます。
 
 ▶ **Dive now → https://meridibrand.com/depths/**
 
@@ -23,7 +23,27 @@
 - 🐾 Comments from the three Meridi cats
 - 🌐 日本語 / English · 🌙 Dark / ☀️ Normal · m / ft / fathoms
 
-## 🌊 Ocean Currents / 世界の海流 — *New in v1.1.0*
+## 🔬 Deep-sea Lab / 深海ラボ — *New in v1.2.0*
+Tap **🔬** in the top bar, or **"Deep-sea lab"** at the bottom of the dive. Keys **1–7** switch scenes.<br>
+上のボタン列の **🔬** か、一番下まで潜ったところの **「深海ラボ」** から開けます。**1〜7** キーで場面を切り替えられます。
+- 🌋 **Hydrothermal vent** — black smoke drawn pixel by pixel with WebGL, ~300–400 °C water, tube worms and vent shrimp. 🔦 Lamps on/off<br>
+  熱水噴出孔：黒いけむりを点ごとに計算して描きます。約300〜400℃の熱い水、チューブワーム、エビ。ライトのオン・オフも
+- 🌊 **Trench cross-section** — the Pacific plate bends and sinks; five zones down to Challenger Deep<br>
+  海溝の断面図：太平洋プレートが沈みこむ様子と、チャレンジャー海淵までの5つの層
+- 🤿 **Dive into the trench** — from 6,000 m between lamp-lit basalt walls to a muddy floor with amphipods<br>
+  海溝へ潜る：ライトに照らされた岩の壁のあいだを、6,000m から泥の海底まで。底ではヨコエビが待っています
+- ✨ **Five zones by light** — watch red fade first and blue last as you sink<br>
+  光で分けた5つの層：沈むほど、赤い光から先に消えていきます
+- 💡 **Living light** — anglerfish, lanternfish and jellyfish (slow glows, no flashing)<br>
+  生き物の光：チョウチンアンコウ・ハダカイワシ・クラゲ（点滅なし）
+- 🌙 **Rising at night** — the daily migration from 200–1,000 m to the surface, one day in ~40 seconds<br>
+  夜に昇る生き物たち：毎日くり返す大移動を、1日約40秒で
+- 🗺 **Deepest trenches map** — a bright map of the ten deepest trenches, with a depth ranking<br>
+  海溝の地図：深い海溝トップ10を明るい地図と深さくらべで
+- 🔗 Open a scene directly: `/depths/#vent`, `#trench`, `#dive`, `#zones`, `#glow`, `#dvm`, `#map`<br>
+  リンクで場面を直接開けます
+
+## 🌊 Ocean Currents / 世界の海流 — *Added in v1.1.0*
 Tap **🌊** in the top bar, or **"See the ocean currents"** at the bottom of the dive.
 上のボタン列の **🌊** か、一番下まで潜ったところの **「海の流れを見る」** から開けます。
 - ✨ **Up to 60,000 particles of light**, colored by sea-surface temperature
@@ -48,6 +68,8 @@ MeridiDepths looks **down** into the sea. Its sister tools take you the rest of 
 MeridiDepths は海の底へ潜る道具です。🌌 MeridiStars は空を見上げ、☁️ MeridiSkies は雲と天気を、🪨 MeridiGround は足もとから宇宙の手前と地球の中心まで、いっしょに旅ができます。
 
 ## Notes / ご注意
+- Lab scenes are simplified illustrations, not to scale. Real vent water does not glow; it is shown as lit by a submersible.<br>
+  深海ラボの絵は、しくみを分かりやすくした再現です。本物の熱い水は光らないので、潜水艇のライトで照らした見え方にしています。
 - Numbers are approximate; habitat depths and records vary between sources.
   数字はだいたいの目安です。資料や調査によって幅があります。
 - The ocean-current map is a simplified model. Sizes, speeds and temperatures are rough guides.
@@ -60,7 +82,19 @@ MeridiDepths は海の底へ潜る道具です。🌌 MeridiStars は空を見�
 - Settings are stored only in your browser (localStorage).
 - Only an anonymous page-view count via [GoatCounter](https://www.goatcounter.com/).
 
+## About / この道具について
+Built from my own curiosity and real-life experience, developed together with AI through trial and error.<br>
+実体験を基に、AIさんと一緒になって試行錯誤しながら作りました。
+
 ## Changelog
+### 🔬 v1.2.0 — 2026-12-??
+- Added: 🔬 Deep-sea lab with 7 full-screen scenes (🔬 button in the top bar, and a button at the bottom of the dive)
+- Added: 🌋 hydrothermal vent with WebGL black smoke, heat shimmer, tube worms, shrimp and a lamp switch
+- Added: 🌊 trench cross-section and 🤿 a ~50 s dive to the muddy floor of Challenger Deep with amphipods
+- Added: ✨ five zones by light, 💡 living light, 🌙 the nightly migration and 🗺 a bright map of the deepest trenches
+- Added: links that open a scene directly (e.g. /depths/#dive); keys 1–7; “← Back to the dive” and Esc
+- Added: new description, Open Graph tags and structured data for search
+
 ### 🌊 v1.1.0 — 2026-11-27
 - Added: 🌊 Ocean Currents — full-screen world map of ocean currents (🌊 button in the top bar, and "See the ocean currents" at the bottom of the dive)
 - Added: up to 60,000 particles colored by sea-surface temperature, with eddies and meanders
