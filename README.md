@@ -10,13 +10,13 @@
 ---
 
 ## Features / できること
-- 🌊 **Scroll to dive** — from the surface to about 10,935 m (Challenger Deep)
+- 🌊 **Scroll to dive** — from the surface to about 10,935 m (Challenger Deep)<br>
   スクロールで、海面から約 10,935m のチャレンジャー海淵まで
-- 🌍 **11 deep places** — Mariana, Tonga, Kuril–Kamchatka, Philippine, Kermadec, Izu–Ogasawara, Puerto Rico, South Sandwich, Japan, Java, Molloy Deep
+- 🌍 **11 deep places** — Mariana, Tonga, Kuril–Kamchatka, Philippine, Kermadec, Izu–Ogasawara, Puerto Rico, South Sandwich, Japan, Java, Molloy Deep<br>
   世界の海溝など 11 か所から選べます（5 つの大洋のいちばん深い所をすべて収録）
-- 📖 **230+ entries** — sea life, shipwrecks, human records, history, "why?" trivia and comparisons
+- 📖 **230+ entries** — sea life, shipwrecks, human records, history, "why?" trivia and comparisons<br>
   生き物・沈没船・人の記録・歴史・「なぜ？」・くらべものなど 230 件以上
-- 📊 **Live gauges** — depth, pressure, temperature and light
+- 📊 **Live gauges** — depth, pressure, temperature and light<br>
   深さ・水圧・水温・光の量を、いつでも表示
 - 🌅 **Morning / noon / dusk light**
 - 📍 **Map links** for trenches and famous shipwrecks (approximate positions)
@@ -46,17 +46,17 @@ Tap **🔬** in the top bar, or **"Deep-sea lab"** at the bottom of the dive. Ke
 ## 🌊 Ocean Currents / 世界の海流 — *Added in v1.1.0*
 Tap **🌊** in the top bar, or **"See the ocean currents"** at the bottom of the dive.
 上のボタン列の **🌊** か、一番下まで潜ったところの **「海の流れを見る」** から開けます。
-- ✨ **Up to 60,000 particles of light**, colored by sea-surface temperature
+- ✨ **Up to 60,000 particles of light**, colored by sea-surface temperature<br>
   最大 6 万粒の光で描く世界の海流。色は海面の水温です
-- 🧭 **15 currents** — Kuroshio, Gulf Stream, North Atlantic Current, Humboldt, Antarctic Circumpolar and more, with eddies and meanders
+- 🧭 **15 currents** — Kuroshio, Gulf Stream, North Atlantic Current, Humboldt, Antarctic Circumpolar and more, with eddies and meanders<br>
   黒潮・湾流・北大西洋海流・フンボルト海流・南極環流など 15 の海流。渦や蛇行も動きます
-- 🖱 **Hover** to see the nearby current, water temperature and flow speed
+- 🖱 **Hover** to see the nearby current, water temperature and flow speed<br>
   マウスを乗せると、近くの海流・水温・流れの速さが出ます
-- 🌡 **El Niño / La Niña** — watch the equatorial Pacific warm and cool (weather effects → [MeridiSkies](https://meridibrand.com/skies/))
+- 🌡 **El Niño / La Niña** — watch the equatorial Pacific warm and cool (weather effects → [MeridiSkies](https://meridibrand.com/skies/))<br>
   エルニーニョ・ラニーニャ：太平洋の赤道が暖かく・冷たくなる様子（天気への影響は MeridiSkies へ）
-- 🌀 **Whirlpools of the world** — Naruto, Saltstraumen, Moskstraumen, Old Sow, Corryvreckan. Tap to zoom in
+- 🌀 **Whirlpools of the world** — Naruto, Saltstraumen, Moskstraumen, Old Sow, Corryvreckan. Tap to zoom in<br>
   世界の渦潮：鳴門・サルトストラウメン・メイルストロム・オールドソウ・コリヴレッカン。押すと近づきます
-- 🌙 **Calm mode** — hide everything and just watch the currents flow
+- 🌙 **Calm mode** — hide everything and just watch the currents flow<br>
   落ち着きモード：パネルを消して、光の流れだけを眺められます
 
 ## 🌌 ↕ ☁️ ↕ 🪨 ↕ 🌊 Sky, Land and Sea / 空・陸・海
@@ -70,11 +70,11 @@ MeridiDepths は海の底へ潜る道具です。🌌 MeridiStars は空を見�
 ## Notes / ご注意
 - Lab scenes are simplified illustrations, not to scale. Real vent water does not glow; it is shown as lit by a submersible.<br>
   深海ラボの絵は、しくみを分かりやすくした再現です。本物の熱い水は光らないので、潜水艇のライトで照らした見え方にしています。
-- Numbers are approximate; habitat depths and records vary between sources.
+- Numbers are approximate; habitat depths and records vary between sources.<br>
   数字はだいたいの目安です。資料や調査によって幅があります。
-- The ocean-current map is a simplified model. Sizes, speeds and temperatures are rough guides.
+- The ocean-current map is a simplified model. Sizes, speeds and temperatures are rough guides.<br>
   海流の地図はしくみを分かりやすくした模型です。大きさ・速さ・水温は目安です。
-- Map positions are approximate. Corrections are welcome in Discussions.
+- Map positions are approximate. Corrections are welcome in Discussions.<br>
   地図の位置もだいたいです。ずれていたら Discussions で教えてください。
 
 ## Privacy / プライバシー
@@ -87,7 +87,7 @@ Built from my own curiosity and real-life experience, developed together with AI
 実体験を基に、AIさんと一緒になって試行錯誤しながら作りました。
 
 ## Changelog
-### 🔬 v1.2.0 — 2026-12-??
+### 🔬 v1.2.0 — 2026-12-18
 - Added: 🔬 Deep-sea lab with 7 full-screen scenes (🔬 button in the top bar, and a button at the bottom of the dive)
 - Added: 🌋 hydrothermal vent with WebGL black smoke, heat shimmer, tube worms, shrimp and a lamp switch
 - Added: 🌊 trench cross-section and 🤿 a ~50 s dive to the muddy floor of Challenger Deep with amphipods
